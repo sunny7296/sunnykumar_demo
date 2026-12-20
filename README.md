@@ -144,8 +144,8 @@ My goal is to build efficient, user-focused solutions while continuously growing
 
 # 💻 Technical Skills
 
-- **Programming:** C, C++
-- **Database:** MySQL
+- **Programming:** C, C++, Python
+- **Database:** MySQL, DBMS
 - **Tools:** VS Code, Turbo C++
 - **IT Proficiency:** DCA / Tally
 - **Operating Systems:** Windows, Linux
