@@ -42,7 +42,7 @@ I enjoy learning programming, building practical applications, solving technical
 💡 **Interested in**
 
 - Software Development
-- C / C++
+- C / C++ / Python
 - Database Management
 - Web Technologies
 - Problem Solving
