@@ -82,7 +82,6 @@ My goal is to build efficient, user-focused solutions while continuously growing
 | 🏫 University | Punjab Technical University, Jalandhar |
 | 📈 CGPA | **7.8 / 10** |
 | 📧 Email | **sksunnykashyap8986@gmail.com** |
-| 📱 Phone | **9523617576** |
 | 🌍 Country | India |
 | 📍 Location | Patna, Bihar |
 | 💼 Status | B.Tech Student |
@@ -228,19 +227,6 @@ Currently working on programming and software development projects using **C, C+
 
 ---
 
-# 👤 Personal Details
-
-| Information | Details |
-|-------------|---------|
-| Father's Name | **Surendra Das** |
-| Date of Birth | **19 April 2005** |
-| Gender | **Male** |
-| Nationality | **Indian** |
-| Marital Status | **Unmarried** |
-| Languages Known | **Hindi & English** |
-| Location | **Patna, Bihar** |
-
----
 
 # 💡 Quote
 
