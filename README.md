@@ -2,7 +2,9 @@
 
 Welcome to my personal portfolio repository!
 
-This project is a simple personal portfolio website developed using HTML and CSS to introduce myself, showcase my technical interests, and present my journey as a Computer Science student.
+🌐 **Live Portfolio Website:** [Visit My Portfolio](https://sunny7296.github.io/sunnykumar_demo/)
+
+A professional, responsive personal portfolio website showcasing my skills, projects, education and journey in Data Science and AI/ML.
 
 ## About the Project
 
