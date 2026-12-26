@@ -243,7 +243,7 @@ a {
     border-radius: 14px;
     overflow: hidden;
     box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
-    transform: rotate(1deg);
+    transform: rotate(0deg);
 }
 
 .window-top {
