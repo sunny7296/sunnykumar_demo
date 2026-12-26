@@ -854,3 +854,20 @@ a:focus-visible {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+
+/* PROFILE PHOTO */
+.profile-photo {
+    margin-bottom: 25px;
+}
+
+.profile-photo img {
+    display: block;
+    width: 135px;
+    height: 135px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+}
